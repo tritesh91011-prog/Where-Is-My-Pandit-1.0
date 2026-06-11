@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Where is my Pandit | Multi Pandit Booking</title>
+  <meta name="description" content="Book approved Pandit Ji profiles for Vrat Katha, Puja, Havan, Yagya and spiritual ceremonies. Demo user, pandit and admin dashboards included." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Where is my Pandit home">
+        <img src="assets/brand-logo.png" alt="Where is my Pandit" />
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#marketplace">Pandits</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#payment">Payment</a>
+      </div>
+      <div class="nav-actions" id="navActions"></div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">॥ कथा, पूजा और संस्कार के लिए verified pandit booking ॥</p>
+        <h1>Multiple Pandit Ji Profiles, One Trusted Booking Platform</h1>
+        <p class="hero-text">Users can book approved pandits for Hindu rituals, while Pandit Ji can create accounts, manage bookings and receive WhatsApp booking details.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#booking">
+            <i data-lucide="calendar-check"></i>
+            Book Pandit Ji
+          </a>
+          <a class="btn secondary" href="#auth">
+            <i data-lucide="user-plus"></i>
+            Create Account
+          </a>
+        </div>
+        <div class="trust-strip">
+          <span><strong id="approvedCount">0</strong> Approved Pandits</span>
+          <span><strong>48</strong> Ritual Services</span>
+          <span><strong>Owner UPI</strong> 7828715882@ptsbi</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Pandit booking marketplace">
+        <div class="mandala-ring"></div>
+        <img class="portrait" src="assets/pandit-portrait.png" alt="पंडित जी" />
+        <div class="contact-card">
+          <strong>पंडित गिरिराज नंदन दाधीच</strong>
+          <a href="mailto:hs07828715882@gmail.com"><i data-lucide="mail"></i> hs07828715882@gmail.com</a>
+          <a href="tel:+917828715882"><i data-lucide="phone"></i> 7828715882</a>
+          <small>All online payments remain on owner UPI/QR only.</small>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section auth-section" id="auth">
+      <div class="section-heading">
+        <span>Accounts</span>
+        <h2>User, Pandit Ji और Admin Login</h2>
+        <p>यह frontend demo है: accounts और bookings आपके browser localStorage में save होंगे।</p>
+      </div>
+      <div class="auth-grid">
+        <article class="auth-card">
+          <h3>Login</h3>
+          <form id="loginForm" class="stack-form">
+            <label>Email / Mobile
+              <input type="text" name="loginId" placeholder="demo@user.com" required />
+            </label>
+            <label>Password
+              <input type="password" name="password" placeholder="demo123" required />
+            </label>
+            <button class="btn primary full" type="submit">
+              <i data-lucide="log-in"></i>
+              Login
+            </button>
+          </form>
+          <div class="demo-logins">
+            <button type="button" data-demo-login="user">Demo User</button>
+            <button type="button" data-demo-login="pandit">Demo Pandit</button>
+            <button type="button" data-demo-login="admin">Demo Admin</button>
+          </div>
+        </article>
+
+        <article class="auth-card">
+          <h3>Create User Account</h3>
+          <form id="userSignupForm" class="stack-form">
+            <label>Name
+              <input type="text" name="name" placeholder="आपका नाम" required />
+            </label>
+            <label>Mobile
+              <input type="tel" name="phone" placeholder="10 digit mobile" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" placeholder="user@example.com" required />
+            </label>
+            <label>Password
+              <input type="password" name="password" placeholder="Create password" required />
+            </label>
+            <button class="btn secondary full" type="submit">
+              <i data-lucide="user-round-plus"></i>
+              User Signup
+            </button>
+          </form>
+        </article>
+
+        <article class="auth-card">
+          <h3>Pandit Ji Registration</h3>
+          <form id="panditSignupForm" class="stack-form">
+            <label>Pandit Name
+              <input type="text" name="name" placeholder="पंडित जी का नाम" required />
+            </label>
+            <label>WhatsApp Number
+              <input type="tel" name="phone" placeholder="10 digit WhatsApp" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" placeholder="pandit@example.com" required />
+            </label>
+            <label>City
+              <input type="text" name="city" placeholder="City / सेवा क्षेत्र" required />
+            </label>
+            <label>Speciality
+              <input type="text" name="speciality" placeholder="Katha, Havan, Sanskar..." required />
+            </label>
+            <label>Experience
+              <input type="text" name="experience" placeholder="10 years" required />
+            </label>
+            <label>Password
+              <input type="password" name="password" placeholder="Create password" required />
+            </label>
+            <button class="btn secondary full" type="submit">
+              <i data-lucide="badge-plus"></i>
+              Register for Approval
+            </button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="section marketplace" id="marketplace">
+      <div class="section-heading">
+        <span>Approved Pandits</span>
+        <h2>अपनी इच्छा अनुसार Pandit Ji चुनें</h2>
+      </div>
+      <div class="pandit-grid" id="panditGrid"></div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <span>Services & Deity Images</span>
+        <h2>कथा, पूजा, हवन और अनुष्ठान</h2>
+      </div>
+      <div class="service-tabs" role="tablist" aria-label="Service categories"></div>
+      <div class="service-list" id="serviceList" aria-live="polite"></div>
+      <p class="note"><strong>Priest Fee Only</strong> में केवल पंडित सेवा शामिल है। <strong>With Complete Puja Material</strong> में पूजा सामग्री और पंडित सेवा शामिल है। Payment always goes to owner UPI/QR.</p>
+    </section>
+
+    <section class="section booking-payment" id="booking">
+      <div class="booking-panel">
+        <div class="section-heading left">
+          <span>Book Selected Pandit</span>
+          <h2>Booking Form</h2>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <label>Booking User
+            <input type="text" id="bookingUserName" placeholder="Login user name auto-fill or type name" required />
+          </label>
+          <label>Your WhatsApp
+            <input type="tel" id="bookingUserPhone" placeholder="Your mobile number" required />
+          </label>
+          <label>Preferred Pandit Ji
+            <select id="panditSelect" required></select>
+          </label>
+          <label>Service
+            <select id="serviceSelect" required></select>
+          </label>
+          <label>Fee Type
+            <select id="feeType" required>
+              <option value="Pandit Ji Fee Only">Pandit Ji Fee Only</option>
+              <option value="With Complete Puja Material">With Complete Puja Material</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>Date
+              <input type="date" id="pujaDate" required />
+            </label>
+            <label>Time
+              <input type="time" id="pujaTime" />
+            </label>
+          </div>
+          <label>Address
+            <textarea id="address" rows="3" placeholder="पूजा का पूरा पता" required></textarea>
+          </label>
+          <label>Notes
+            <textarea id="notes" rows="3" placeholder="गोत्र, मुहूर्त या विशेष जानकारी"></textarea>
+          </label>
+          <div class="selected-price" id="selectedPrice">Selected price will appear here.</div>
+          <button class="btn primary full" type="submit">
+            <i data-lucide="message-circle"></i>
+            Save Booking & WhatsApp Pandit
+          </button>
+        </form>
+      </div>
+
+      <aside class="payment-panel" id="payment">
+        <div class="section-heading left">
+          <span>Owner Payment Only</span>
+          <h2>QR, UPI और COD</h2>
+        </div>
+        <div class="qr-card">
+          <img src="assets/payment-qr.png" alt="Paytm payment QR code for owner account" />
+          <p>Paytm Accepted Here</p>
+          <strong>UPI ID: <span id="upiId">7828715882@ptsbi</span></strong>
+          <button class="btn secondary full" id="copyUpi" type="button">
+            <i data-lucide="copy"></i>
+            Copy UPI ID
+          </button>
+          <a class="btn primary full" href="upi://pay?pa=7828715882@ptsbi&pn=Harshit%20Sharma&cu=INR">
+            <i data-lucide="indian-rupee"></i>
+            Pay via UPI
+          </a>
+        </div>
+        <div class="cod-box">
+          <i data-lucide="wallet"></i>
+          <div>
+            <h3>COD / Pay after Puja</h3>
+            <p>Cash payment पूजा के बाद उपलब्ध है। Online payment केवल owner UPI/QR पर करें।</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section dashboard-section" id="dashboard">
+      <div class="section-heading">
+        <span>Role Dashboard</span>
+        <h2 id="dashboardTitle">Dashboard</h2>
+      </div>
+      <div id="dashboardContent" class="dashboard-content"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer" id="contact">
+    <p>॥ कथा मात्र सुनने की नहीं, जीवन में उतारने की चीज है ॥</p>
+    <div class="footer-links">
+      <span><i data-lucide="shield-check"></i> Demo Admin: admin@whereismypandit.com / admin123</span>
+      <a href="mailto:hs07828715882@gmail.com"><i data-lucide="mail"></i> hs07828715882@gmail.com</a>
+      <a href="tel:+917828715882"><i data-lucide="phone"></i> 7828715882</a>
+      <a href="https://wa.me/917828715882"><i data-lucide="message-circle"></i> Owner WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
